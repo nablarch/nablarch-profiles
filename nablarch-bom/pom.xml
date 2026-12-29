@@ -17,7 +17,7 @@
 
   <groupId>com.nablarch.profile</groupId>
   <artifactId>nablarch-bom</artifactId>
-  <version>5u27</version>
+  <version>5-NEXT-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <name>nablarch-bom</name>
